@@ -21,12 +21,10 @@ void quicksort(int arr[], int first, int last) {
         }
     }
     
-    // Place pivot in its final position
     int temp = arr[first];
     arr[first] = arr[j];
     arr[j] = temp;
     
-    // Recursively sort sub-arrays
     quicksort(arr, first, j - 1);
     quicksort(arr, j + 1, last);
 }
@@ -36,7 +34,7 @@ int main() {
     int arr[8];  
     
     for (int i = 0; i < size; i++) {
-        printf("Enter element %d: ", i + 1);
+        printf("%d: ", i + 1);
         scanf("%d", &arr[i]);
     }
     
